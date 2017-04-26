@@ -76,14 +76,15 @@ sisetame nimeruumid ActorDbContext'ile ja UseSqlServer'ile (Ctrl + .).
 Nüüd lisame uue kontrolleri, seda saab teha parem klikk Controllers kaustale ja `add->class`. Nimetame selle ActorsController'iks.
 
 Lisame pärinevuse:
+```
 namespace DemoMVC.Controllers
 {
-    public class ActorsController : `Controller`
+    public class ActorsController : Controller
     {
 
     }
 }
-
+```
 Ja Controller'ile külge ka nimeruum (Ctrl + .): `using Microsoft.AspNetCore.Mvc`.
 
 Lisame konstruktori kirjutades lühendi ctor ja 2x tab.
